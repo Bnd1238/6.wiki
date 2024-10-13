@@ -1,1 +1,1 @@
-![Image](Ui_mockup.jpg)
+![Image](https://github.com/Bnd1238/6/blob/master/Ui_mockup.png)
